@@ -6,6 +6,8 @@
 
 <p align="center"><a href="https://torusapps.com/mini-machines/"><b>Download Mini Machines APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/mini-machines/privacy/">Privacy policy</a></p>
 
+<p align="center"><img src="screens/mini-machines-1.webp" width="400" alt="The opening screen"> <img src="screens/mini-machines-3.webp" width="400" alt="Track select on the Breakfast Table"> <img src="screens/mini-machines-5.webp" width="400" alt="Racing past spilled milk and toast ramps"></p>
+
 ## About Mini Machines
 
 Mini Machines is a top-down arcade racer in full 3D. Tiny toy vehicles race across giant everyday places: a breakfast table, a garage workbench, a school desk, the bath, a pool table, the freezer drawer and more. Four racers, three laps, and hazards that come from each place: spilled honey slows you, oil and milk make you skid, and the table edge drops you off the track.

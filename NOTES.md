@@ -1,8 +1,5 @@
-## Mini Machines 1.4.0
+## Mini Machines 1.4.1
 
-- Bigger steering buttons: double the width and 15% taller.
-- New Steering & controls screen in Settings. Choose Buttons, Slide pad, Thumbstick, Steering wheel or Tilt, and try them on a test strip before you race.
-- Easy steering for the thumbstick: the car drives the way you push.
-- Control size from 70% to 150%, control opacity, control height and a left-handed switch.
+- Turning no longer sounds like hitting the track edge. Skids now make a tyre squeal with a lighter buzz, instead of the same thud as a crash.
 
 Download and details: https://torusapps.com/mini-machines/

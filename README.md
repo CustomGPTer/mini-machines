@@ -32,7 +32,7 @@ There are 24 tracks across 12 places, each with its own vehicle: sports cars, 4x
 
 - **Jumps and voids:** Toast ramps, ruler bridges and spanner jumps, and edges to fall off.
 - **Drift boost:** Brake through the corners to fill the boost meter.
-- **Touch, tilt or controller:** Edit the touch layout, set tilt sensitivity, remap a game controller.
+- **Steer your way:** Big steering buttons, a slide pad, a thumbstick with optional Easy steering, a steering wheel or tilt, with a test strip to try them first. Resize, fade or move the controls, switch to left-handed, or use a game controller.
 - **Highlights:** Replays of your best moments, saved on the phone.
 
 ## Download the Mini Machines APK
